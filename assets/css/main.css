@@ -205,7 +205,8 @@ span.author-list {
 }
 
 span.author-list .author-me {
-    font-style: italic;
+    font-style: normal;
+    color: #404040;
 }
 
 table td.contact-key {
