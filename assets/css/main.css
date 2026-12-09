@@ -407,6 +407,10 @@ ul > li.telegram:before {
         font-size: 1rem;
     }
 
+    .section-indent {
+        padding-left: 24px;
+    }
+
     .avatar {
         width: 250px;
         float: none;
